@@ -189,12 +189,6 @@
   <a href="https://github.com/MoraStellae"><img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&amp;logo=github&amp;logoColor=181717" alt="GitHub"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pablo-morales-donoso/">LinkedIn</a>
-  · <a href="mailto:pablomoralesd445@gmail.com">Email</a>
-  · <a href="https://github.com/MoraStellae">GitHub</a>
-</p>
-
 ---
 
 <p align="right"><img src="https://komarev.com/ghpvc/?username=MoraStellae&amp;style=flat&amp;color=59446E&amp;label=profile+views" alt="Profile views"></p>
