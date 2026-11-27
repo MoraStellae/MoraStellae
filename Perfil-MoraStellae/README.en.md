@@ -1,4 +1,7 @@
-<p align="right"><a href="README.es.md">Español</a></p>
+<p align="right">
+  <a href="#" aria-current="page" hreflang="en"><img src="assets/idiomas/en-activo.svg" width="88" height="30" alt="English (current language)"></a>
+  <a href="README.es.md" hreflang="es"><img src="assets/idiomas/es.svg" width="88" height="30" alt="Español"></a>
+</p>
 
 <div align="center">
   <h1><img src="assets/banners/banner-astro-v4.svg" width="960" alt="Pablo Morales Donoso · MoraStellae. Science. Data. Intelligence. Physics &amp; Astronomy · Data Science &amp; AI."></h1>
